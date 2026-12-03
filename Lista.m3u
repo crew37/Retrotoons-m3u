@@ -1,59 +1,55 @@
 #EXTM3U
-#EXTINF:-1,RetroToons Op 1
-https://live20.bozztv.com/akamaissh101/ssh101/retrotoons/chunks.m3u8
-#EXTINF:-1,RetroToons Op 2
-https://live20.bozztv.com/giatv/giatv-Retrotoonstv/Retrotoonstv/chunks.m3u8
-#EXTINF:-1,Canal LMS | Mexico
-https://live20.bozztv.com/akamaissh101/ssh101/canallms/playlist.m3u8
-#EXTINF:-1,Locomotion 24/7
-https://live20.bozztv.com/giatvplayout7/giatv-210075/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1,Locomotion
-http://146.19.49.197:81/live/loco_hi/index.m3u8
-#EXTINF:-1,LocomotionESP|ND
-https://live20.bozztv.com/akamaissh101/ssh101/myevent2025/chunks.m3u8
-#EXTINF:-1,XtremaTV
-https://vtm1.msinteractiva.com/multivoxretcartoon/multivoxretcartoon/playlist.m3u8?hls_ctx=14r87re4
-#EXTINF:-1,Best Clasicos TV
+#EXTINF:-1 tvg-id="retrotoons" group-title="RetroToons",RetroToons
+https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/playlist.m3u8
+#EXTINF:-1 tvg-id="jetix" group-title="RetroToons",Jetix
+https://183.giatvcdn.com/giatv/giatv-MYJETIXRETRO/MYJETIXRETRO/chunks.m3u8
+#EXTINF:-1 tvg-id="Canal-lms" group-title="RetroToons",Canal LMS | Mexico
+https://183.giatvcdn.com/ssh101/ssh101/canallms/chunks.m3u8
+#EXTINF:-1 tvg-id="Janimotion" group-title="RetroToons",Janimotion
+https://janimotion.com/hls/janimotion/index.m3u8
+#EXTINF:-1 tvg-id="Extrema" group-title="RetroToons",XtremaTV
+https://stmv3.voxtvhd.com.br/xtremaretrocartoons/xtremaretrocartoons/playlist.m3u8
+#EXTINF:-1 tvg-id="best-clasicos-tv" group-title="RetroToons",Best Clasicos TV
 https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
-#EXTINF:-1,EnerGeek Retro
-https://backend.energeek.cl/webtv/egretroweb/tracks-v1a1/mono.m3u8?token=S3r3noTV
-#EXTINF:-1,Magic Kids TV Argentina
-https://183.bozztv.com/giatv/giatv-magicplus/magicplus/chunks.m3u8
-#EXTINF:-1,Magic Kids OK
-https://kali.vdopanel.com:3007/stream/play.m3u8
-#EXTINF:-1,RetroMagico
-https://lbgo.bozztv.com/ssh101/ssh101/retromagicocnl/chunks.m3u8?lb_backend_hint=6
-#EXTINF:-1,Dreiko TV
+#EXTINF:-1 tvg-id="energeek-retro" group-title="RetroToons",EnerGeek Retro
+https://cl-2.backend.energeek.cl/bkp/egretroweb/tracks-v1a1/mono.ts.m3u8?token=W3bEnerG33k2026
+#EXTINF:-1 tvg-id="magic-kids-argentina" group-title="RetroToons",Magic Kids TV Argentina
+https://183.giatvcdn.com/giatv/giatv-magicplus/magicplus/chunks.m3u8
+#EXTINF:-1 tvg-id="magic-kids-ok" group-title="RetroToons",Magic Kids OK
+https://kali.vdopanel.com:3957/stream/play.m3u8
+#EXTINF:-1 tvg-id="retromagico" group-title="RetroToons",RetroMagico
+https://183.giatvcdn.com/ssh101/ssh101/retromagicocnl/chunks.m3u8
+#EXTINF:-1 tvg-id="dreiko-tv" group-title="RetroToons",Dreiko TV
 https://cloudvideo.servers10.com:8081/8020/index.m3u8
-#EXTINF:-1,Anime StationV
+#EXTINF:-1 tvg-id="anime-stationv" group-title="RetroToons",Anime StationV
 https://live20.bozztv.com/akamaissh101/ssh101/livestreamingtv/chunks.m3u8
-#EXTINF:-1,Retro TV HD
-https://live20.bozztv.com/akamaissh101/ssh101/retrotvcr2025/playlist.m3u8
-#EXTINF:-1,TV Retro Palmares
-https://live20.bozztv.com/akamaissh101/ssh101/tvretropalmares/chunks.m3u8
-#EXTINF:-1,TV Los Pitufos
+#EXTINF:-1 tvg-id="retro-tv-hd" group-title="RetroToons",Retro TV HD
+https://183.giatvcdn.com/ssh101/ssh101/retrotvcr2025/chunks.m3u8
+#EXTINF:-1 tvg-id="tv-retro-palmares" group-title="RetroToons",TV Retro Palmares
+https://183.giatvcdn.com/ssh101/ssh101/tvretropalmares/chunks.m3u8
+#EXTINF:-1 tvg-id="tv-los-pitufos" group-title="RetroToons",TV Los Pitufos
 https://imps-smrfs.otteravision.com/imps/smrfs/smrfs.m3u8
-#EXTINF:-1,Delmi Channel
+#EXTINF:-1 tvg-id="delmi-channel" group-title="RetroToons",Delmi Channel
 https://live20.bozztv.com/giatvplayout7/giatv-209474/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1,Pantalla Clásica EC
-https://lbgo.bozztv.com/ssh101/ssh101/pantallaclasics/chunks.m3u8?lb_backend_hint=7
-#EXTINF:-1,Sumaq TV
-https://lbgo.bozztv.com/ssh101/ssh101/makins/chunks.m3u8?lb_backend_hint=7
-#EXTINF:-1,Canal Retrox TV
+#EXTINF:-1 tvg-id="pantalla-clasica" group-title="RetroToons",Pantalla Clásica EC
+https://183.giatvcdn.com/ssh101/ssh101/pantallaclasics/chunks.m3u8
+#EXTINF:-1 tvg-id="sumaq-tv" group-title="RetroToons",Sumaq TV
+https://183.giatvcdn.com/ssh101/ssh101/makins/chunks.m3u8
+#EXTINF:-1 tvg-id="canal-retrox" group-title="RetroToons",Canal Retrox TV
 https://stream-retroxtv.site/live/ofertasplustv.m3u8
-#EXTINF:-1,Canal Retrox Plus
-https://live20.bozztv.com/akamaissh101/ssh101/erinaca/chunks.m3u8
-#EXTINF:-1,Mi Televisión Clásica
+#EXTINF:-1 tvg-id="canal-retrox-plus" group-title="RetroToons",Canal Retrox Plus
+https://stream-retroxtv.site/w/YsgWSG6WtjajVhCmgkC9kkda.m3u8
+#EXTINF:-1 tvg-id="mi-television-clasica" group-title="RetroToons",Mi Televisión Clásica
 https://mitv.getstreamhosting.com:1936/live/live/chunklist_w1917734841.m3u8
-#EXTINF:-1,Tele Clásica
+#EXTINF:-1 tvg-id="tele-clasica" group-title="RetroToons",Tele Clásica
 https://vtm1.msinteractiva.com/teleclasica/teleclasica/playlist.m3u8
-#EXTINF:-1,CN City
+#EXTINF:-1 tvg-id="cn-city" group-title="RetroToons",CN City
 https://envivo.cncity.live/hls/envivo.m3u8
-#EXTINF:-1,Retro Plus
-https://scl.edge.grupoz.cl/retroplustvuno/live/chunklist_w1463797368.m3u8
-#EXTINF:-1,Zyoon TV
+#EXTINF:-1 tvg-id="retro-plus" group-title="RetroToons",Retro Plus
+https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/main_stream.m3u8
+#EXTINF:-1 tvg-id="zyoontv" group-title="RetroToons",Zyoon TV
 https://live20.bozztv.com/giatv/giatv-ZYOONTV/ZYOONTV/chunks.m3u8
-#EXTINF:-1,Cuentos de la Cripta 24/7
-https://live20.bozztv.com/giatvplayout7/giatv-210858/playlist.m3u8
-#EXTINF:-1,Tele Mas
+#EXTINF:-1 tvg-id="Cuento-Cripta" group-title="RetroToons",Cuentos de la Cripta 24/7
+https://183.giatvcdn.com/giatvplayout7/giatv-210858/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="Tele-Mas" group-title="RetroToons",Tele Mas
 https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8
